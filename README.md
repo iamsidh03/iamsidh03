@@ -8,7 +8,7 @@
 
 ## About
 
-I am a Software Engineer at Accenture working on cloud automation tooling. My focus is on removing manual effort from infrastructure and delivery: automating provisioning, building reliable CI/CD pipelines, and making environments reproducible and observable.
+I am a Software Engineer at Accenture working on cloud automation tools. My focus is on removing manual effort from infrastructure and delivery: automating provisioning, building reliable CI/CD pipelines, and making environments reproducible and observable.
 
 My background is in backend engineering with Java, Spring Boot, and Node.js, which shapes how I approach DevOps — I treat infrastructure and automation as software, with the same attention to design, testing, and maintainability.
 
