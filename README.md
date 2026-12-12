@@ -1,35 +1,33 @@
 # Siddharth Raj
 
-**Software Engineer at Accenture** · DevOps · Cloud Automation · Backend Engineering
+**Advanced Application Engineering Analyst at Accenture**
+DevOps · Infrastructure as Code · Multi-Cloud (AWS and Azure) · CI/CD Automation
 
-[LinkedIn](https://linkedin.com/in/iamsidh03) · [Portfolio](https://portfolio-rust-seven-57j41rsy8w.vercel.app/) · [LeetCode](https://leetcode.com/u/iamsidh03/) · [GitHub](https://github.com/iamsidh03)
+[LinkedIn](https://linkedin.com/in/iamsidh03) · [Portfolio](https://portfolio-rust-seven-57j41rsy8w.vercel.app/) · [GitHub](https://github.com/iamsidh03) · [Leetcode](https://leetcode.com/u/iamsidh03/) 
 
 ---
 
 ## About
 
-I'm a DevOps engineer focused on Infrastructure as Code and multi-cloud automation.
+DevOps engineer at Accenture specialising in Infrastructure as Code and cloud automation across AWS and Azure.
 
-At Accenture, I work on IaC tooling for AWS and Azure. The work covers defining infrastructure as code, automating how environments are provisioned and changed, and wiring it all into DevOps pipelines so deployments are consistent, repeatable, and auditable.
+I build IaC tooling with Terraform, CloudFormation, and ARM/Bicep, automate configuration with Ansible, and deliver infrastructure changes through CI/CD pipelines in Azure DevOps, Jenkins, GitHub Actions, and GitLab CI.
 
-I care about infrastructure that is version-controlled, reviewed like any other code, and easy for the next engineer to understand and operate.
+Currently deepening my work in Kubernetes, GitOps, and observability. Working knowledge of backend development (Java, Spring Boot, Node.js).
 
-Outside work, I build hands-on platforms to go deeper into Kubernetes, GitOps, and observability. The most complete one is aws-devops-platform.
-
-I also have a working knowledge of backend development (Java, Spring Boot, Node.js), which helps me understand the applications I deploy and support.
-
-Open to conversations about DevOps, platform engineering, and cloud infrastructure roles. The best way to reach me is LinkedIn.
 ---
 
 ## Experience
 
-**Software Engineer** — Accenture
+### Advanced Application Engineering Analyst — Accenture
 *Present*
 
-- Build and maintain internal cloud automation tooling used to provision and manage infrastructure
-- Automate repetitive operational workflows, reducing manual intervention and configuration drift
-- Contribute to CI/CD pipelines that standardise build, test, and deployment processes
-- Work within Agile teams alongside platform, development, and operations stakeholders
+- Develop and maintain Infrastructure as Code for provisioning and managing cloud resources across **AWS and Azure**, using **Terraform, CloudFormation, and ARM/Bicep**
+- Build reusable, parameterised IaC modules and templates that standardise environment setup across projects
+- Automate server and application configuration with **Ansible**, reducing manual setup and configuration drift
+- Design and maintain CI/CD pipelines in **Azure DevOps, Jenkins, GitHub Actions, and GitLab CI** that validate, plan, and apply infrastructure changes
+- Enforce change control through version control, pull-request reviews, and pipeline-gated deployments
+- Collaborate with platform, development, and operations teams in an Agile delivery model to resolve infrastructure and deployment issues
 
 ---
 
@@ -37,19 +35,18 @@ Open to conversations about DevOps, platform engineering, and cloud infrastructu
 
 | Area | Technologies |
 |---|---|
-| Cloud | AWS (EKS, EC2, VPC, IAM, S3), Microsoft Azure |
+| Cloud Platforms | Amazon Web Services (EKS, EC2, VPC, IAM, S3), Microsoft Azure |
+| Infrastructure as Code | Terraform (HCL), AWS CloudFormation, Azure ARM Templates, Azure Bicep |
+| Configuration Management | Ansible |
+| CI/CD | Azure DevOps Pipelines, Jenkins, GitHub Actions, GitLab CI |
 | Containers and Orchestration | Docker, Kubernetes, Amazon EKS |
-| Infrastructure as Code | Terraform (HCL), Ansible |
-| CI/CD and GitOps | Jenkins, GitHub Actions, Azure DevOps, GitOps workflows |
-| Scripting and Automation | Python, Bash, PowerShell |
-| Operating Systems | Linux (Ubuntu, RHEL), shell administration |
-| Monitoring | Prometheus, Grafana |
-| Languages | Java, JavaScript, Python, SQL, C++ |
-| Backend | Spring Boot, Spring Security, Spring Data JPA, Hibernate, Node.js, Express.js |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| Tooling | Git, GitHub, Maven, Postman, VS Code, IntelliJ IDEA |
+| GitOps and Observability | GitOps workflows, Prometheus, Grafana |
+| Scripting | Python, Bash, PowerShell |
+| Operating Systems | Linux (Ubuntu, RHEL) |
+| Version Control | Git, GitHub, GitLab |
+| Backend (working knowledge) | Java, Spring Boot, Node.js, Express.js, PostgreSQL, MongoDB |
 
-**Foundations:** Linux internals, Computer Networks, Operating Systems, System Design, Data Structures and Algorithms, Agile/Scrum
+**Foundations:** Cloud Networking, Linux Administration, Operating Systems, Computer Networks, System Design, Agile/Scrum
 
 ---
 
@@ -84,19 +81,13 @@ Full-stack real-time messaging application.
 
 `MongoDB` `Express` `React` `Node.js` `Socket.IO` `Cloudinary`
 
-### [Breast Cancer Detection](https://github.com/iamsidh03/Breast-Cancer-Detection)
-Machine learning classification model with a web interface for running predictions.
-
-`Python` `Jupyter Notebook` `React` `Tailwind CSS`
-
 ---
 
 ## Certifications and Problem Solving
 
 - Developing Back-End Apps with Node.js and Express — Coursera
 - Programming with JavaScript — Coursera
-- 400+ data structures and algorithms problems solved
-- LeetCode contest rating 1483 (peak 1503)
+- 400+ data structures and algorithms problems solved · LeetCode peak rating 1503
 
 ---
 
