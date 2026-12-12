@@ -8,12 +8,17 @@
 
 ## About
 
-I am a Software Engineer at Accenture working on cloud automation tools. My focus is on removing manual effort from infrastructure and delivery: automating provisioning, building reliable CI/CD pipelines, and making environments reproducible and observable.
+I'm a DevOps engineer focused on Infrastructure as Code and multi-cloud automation.
 
-My background is in backend engineering with Java, Spring Boot, and Node.js, which shapes how I approach DevOps — I treat infrastructure and automation as software, with the same attention to design, testing, and maintainability.
+At Accenture, I work on IaC tooling for AWS and Azure. The work covers defining infrastructure as code, automating how environments are provisioned and changed, and wiring it all into DevOps pipelines so deployments are consistent, repeatable, and auditable.
 
-**Current focus:** Infrastructure as Code, container orchestration, CI/CD design, and cloud-native architecture.
+I care about infrastructure that is version-controlled, reviewed like any other code, and easy for the next engineer to understand and operate.
 
+Outside work, I build hands-on platforms to go deeper into Kubernetes, GitOps, and observability. The most complete one is aws-devops-platform.
+
+I also have a working knowledge of backend development (Java, Spring Boot, Node.js), which helps me understand the applications I deploy and support.
+
+Open to conversations about DevOps, platform engineering, and cloud infrastructure roles. The best way to reach me is LinkedIn.
 ---
 
 ## Experience
